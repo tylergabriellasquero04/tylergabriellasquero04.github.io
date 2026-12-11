@@ -10,6 +10,9 @@ labels:
   - Design Patterns
   - Manoa Forums
 ---
+<img class="img-fluid" src="../img/design-patterns.jpg" alt="Architectural house blueprint" width="600">
+*Image source: [ElasticComputeFarm on Pixabay](https://pixabay.com/photos/floor-plan-blueprint-house-home-1474454/).*
+
 
 ## A Blueprint for Better Software
 
