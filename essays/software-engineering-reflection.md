@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Why Reinvent the Wheel? Understanding Software Design Patterns"
+title: "Lessons Beyond the Code"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-16
 published: true
