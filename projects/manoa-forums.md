@@ -1,17 +1,17 @@
-
 ---
 layout: project
 type: project
-image: img/manoa-forums/landing.page.png
+image: img/manoa-forums/landing-page.png
+title: "Manoa Forums"
 date: 2026-12-16
 published: true
 labels:
- - Software Engineering
- - Web Development
- - Next.js 
- - TypeScript
- - Team Collaboration
-summary: "A web application designed to strengthen communication and engagement within the University of Hawai'i at Manoa community."
+  - Software Engineering  
+  - Web Development
+  - Next.js
+  - TypeScript
+  - Team Collaboration
+summary: "A final class project that I worked on with three other people in my Photography 1 class during my senior year at Waipahu High School."
 ---
 
 <img class="img-fluid rounded d-block mx-auto mb-4" src="../img/manoa-forums/landing-page.png" alt="Manoa Forums landing page">
