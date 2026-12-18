@@ -6,16 +6,39 @@ title: "The Monstrous Chair"
 date: Fall 2022 - Spring 2023
 published: true
 labels:
-  - High School 
   - Photography
   - Photoshop
-summary: "A final class project that I worked on with three other people in my Photography 1 class during my senior year at Waipahu High School."
+  - Visual Storytelling
+  - Team Collaboration
+summary: "A collaborative photography project using creative storytelling and image editing to represent the transition from high school into adulthood."
 ---
 
-The whole premise of this project was for my groupmates and me to capture a scene that tells a story within a picture. My group consisted of myself, a Senior, two Juniors, and one Freshman. After a few days and weeks of planning and thinking my group decided on our scene. 
+<img class="img-fluid rounded d-block mx-auto mb-4"
+     src="../img/Monster%20Chair/Monster%20Chair.jpg"
+     alt="The Monstrous Chair photography project">
 
-The idea, or rather, story of the scene was that a chair that had turned into a monster would attempt to eat me. My groupmates would then try to get me out of the monster chair by holding its mouth open with weapons and attempting to pull me out of the monster's mouth. 
+## Project Overview
 
-Another theme in our story was that the monster chair represented life after high school. So me getting eaten by the chair represented the things that come after high school, such as work, college, and more. This ties into me being the senior student of the project, and the underclassmen attempting to get me out of the monster chair's mouth represents them trying to bring me back to high school. 
+During my senior year at Waipahu High School, I collaborated with three classmates on a final project for my Photography 1 class.
 
-The main photography practices our photography teacher, Ms. Ednah Folk, wanted us to do were cropping, Photoshop, and scene setting. 
+The objective was to create a photograph that communicated a story through composition, scene design, and photo editing.
+
+## The Story Behind the Photograph
+
+Our group developed a fictional scene in which a chair transforms into a monster and attempts to consume me while my teammates work together to rescue me.
+
+Beyond its humorous appearance, the photograph represents the transition from high school into adulthood. The monster symbolizes the responsibilities and uncertainties associated with graduation, including college, employment, and future career decisions.
+
+As the senior student in our group, I represented someone preparing to leave high school, while my younger classmates represented the familiarity and experiences of school life.
+
+## My Contributions
+
+I collaborated with my teammates in developing the project's concept, planning the scene, and participating in the photograph.
+
+Under the guidance of our photography teacher, Ms. Ednah Folk, our group applied techniques involving composition, cropping, scene setting, and Adobe Photoshop to communicate our intended story.
+
+## Lessons Learned
+
+Through this project, I gained experience in creative collaboration, visual communication, photography, and image editing.
+
+I also learned that images can communicate abstract ideas and emotions without relying on written explanations. This experience helped me appreciate the value of creativity and visual storytelling, skills that can also be applied when developing engaging educational materials.
