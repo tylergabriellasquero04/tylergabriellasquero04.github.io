@@ -1,20 +1,19 @@
 ---
 layout: project
 type: project
-image: img/manoa-forums/landing-page.png
+image: img/manoa-forum/landing-page.png
 title: "Manoa Forums"
 date: 2026-12-16
 published: true
-labels:
-  - Software Engineering  
+labels: 
+  - Software Engineering
   - Web Development
   - Next.js
   - TypeScript
   - Team Collaboration
-summary: "A web application designed to strengthen communication and engagement within the University of Hawai'i at Manoa community."
 ---
 
-<img class="img-fluid rounded d-block mx-auto mb-4" src="../img/manoa-forums/landing-page.png" alt="Manoa Forums landing page">
+<img class="img-fluid rounded d-block mx-auto mb-4" src="../img/manoa-forum/landing-page.png" alt="Manoa Forums landing page">
 
 ## Project Overview
 
@@ -26,9 +25,23 @@ I developed this application alongside three other students as part of a softwar
 
 My primary responsibility was developing the account authentication and account management features. These included the sign-in, sign-up, sign-out, and change password pages.
 
-<img class="img-fluid rounded d-block mx-auto my-4" src="../img/manoa-forums/sign-in.png" alt="Manoa Forums sign-in page">
+<div class="row g-3 my-4">
+  <div class="col-md-6 text-center">
+    <img class="img-fluid rounded border" src="../img/manoa-forum/sign-in.png" alt="Manoa Forums sign-in page">
+    <p class="text-muted mt-2">Sign-in page</p>
+  </div>
+  <div class="col-md-6 text-center">
+    <img class="img-fluid rounded border" src="../img/manoa-forum/sign-up.png" alt="Manoa Forums sign-up page">
+    <p class="text-muted mt-2">Sign-up page</p>
+  </div>
+</div>
 
 While developing these features, I gained experience with user authentication, form validation, database integration, and session management. I also worked on improving the user experience by relocating the change password option to the edit profile page in response to community feedback.
+
+<div class="text-center my-4">
+  <img class="img-fluid rounded border" src="../img/manoa-forum/change-password.png" alt="Manoa Forums change password page">
+  <p class="text-muted mt-2">Change password page</p>
+</div>
 
 Additionally, I contributed to the project's documentation and participated in gathering community feedback to identify potential improvements to the application.
 
