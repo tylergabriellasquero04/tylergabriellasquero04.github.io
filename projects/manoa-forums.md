@@ -11,6 +11,7 @@ labels:
   - Next.js
   - TypeScript
   - Team Collaboration
+summary: "A collaborative full-stack web application developed to strengthen communication and community engagement at UH Mānoa, with my contributions focusing on user authentication and account management."
 ---
 
 <img class="img-fluid rounded d-block mx-auto mb-4" src="../img/manoa-forum/landing-page.png" alt="Manoa Forums landing page">
