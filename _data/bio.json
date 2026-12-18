@@ -1,129 +1,177 @@
 {
   "basics": {
     "name": "Tyler Gabriel Lasquero",
-    "label": "Student (Undergraduate)",
+    "label": "Mathematics Education and Computer Science Student",
     "picture": "https://avatars.githubusercontent.com/u/327383353?s=400&u=88ccedfe4f771268eeb3ceb9133ed4502d371457&v=4",
     "email": "tgal@hawaii.edu",
-    "phone": "808-220-2376",
+    "phone": "",
     "website": "https://tylergabriellasquero04.github.io",
-    "summary": "I am a full-time student attending the University of Hawaii at Manoa. I'm currently in my 4th year at UH Manoa. I am pursuing a Bachelor's Degree in Secondary Education - Mathematics. I'm also pursuing a minor in Computer Science. I'm expecting to graduate in Spring 2028.",
-    "location": { "address": "", "postalCode": "96797", "city": "Waipahu", "countryCode": "USA", "region": "Hawaii" },
+    "summary": "I am a fourth-year undergraduate student at the University of Hawaiʻi at Mānoa pursuing a Bachelor of Education in Secondary Education – Mathematics with a minor in Computer Science. I expect to graduate in Spring 2028. My professional interests include mathematics education, software engineering, cybersecurity, and the integration of technology into education.",
+    "location": {
+      "address": "",
+      "postalCode": "96797",
+      "city": "Waipahu",
+      "countryCode": "USA",
+      "region": "Hawaiʻi"
+    },
     "profiles": [
-      { "network": "github", "username": "tylergabriellasquero04", "url": "http://github.com/tylergabriellasquero04" },
-      { "network": "linkedin", "username": "Tyler Gabriel Lasquero", "url": "https://www.linkedin.com/in/tyler-gabriel-lasquero-31a920433/"},
-      { "network": "instagram", "username": "tylergabriel04", "url": "http://instagram.com/tylergabriel04" }
+      {
+        "network": "github",
+        "username": "tylergabriellasquero04",
+        "url": "https://github.com/tylergabriellasquero04"
+      },
+      {
+        "network": "linkedin",
+        "username": "Tyler Gabriel Lasquero",
+        "url": "https://www.linkedin.com/in/tyler-gabriel-lasquero-31a920433/"
+      },
+      {
+        "network": "instagram",
+        "username": "tylergabriel04",
+        "url": "https://instagram.com/tylergabriel04"
+      }
     ]
   },
   "interests": [
-    { "name": "Teaching" },
-    { "name": "Mathematics" },
-    { "name": "Cybersecurity"},
-    { "name": "Gaming" }
+    { "name": "Mathematics Education" },
+    { "name": "Software Engineering" },
+    { "name": "Cybersecurity" },
+    { "name": "STEM Education" },
+    { "name": "Esports" }
   ],
   "skills": [
     {
-      "name": "Languages and Frameworks",
-      "keywords": [ "Java, JavaScript, Python, C++" ]
+      "name": "Programming Languages",
+      "keywords": ["Java", "JavaScript", "TypeScript", "Python", "C", "C++"]
     },
     {
-      "name": "ToolSets/OS",
-      "keywords": [ "MacOS, Git/GitHub, Eclipse, Visual Studio IDE" ]
+      "name": "Web Development",
+      "keywords": ["HTML", "CSS", "React", "Next.js", "Bootstrap", "NextAuth"]
+    },
+    {
+      "name": "Databases",
+      "keywords": ["PostgreSQL", "Prisma"]
+    },
+    {
+      "name": "Development Tools",
+      "keywords": ["Git", "GitHub", "Visual Studio Code", "Eclipse", "ESLint"]
+    },
+    {
+      "name": "Operating Systems and Virtualization",
+      "keywords": ["macOS", "Ubuntu Linux", "VMware Fusion", "Docker"]
+    },
+    {
+      "name": "Professional Skills",
+      "keywords": ["Teaching", "Communication", "Leadership", "Team Collaboration", "Lesson Planning"]
     }
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Secondary Education - Mathematics & Computer Science (expected Spring 2028)",
-      "studyType": "BED, AS",
+      "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
+      "area": "Secondary Education – Mathematics; Minor in Computer Science (expected Spring 2028)",
+      "studyType": "B.Ed.",
       "startDate": "2023-08-26",
       "endDate": "Present",
       "courses": [
-        "MATH: 111, 112, 241, 242, 243, 301, 311, 321, 372, 420",
-        "ICS: 111, 141, 211, 212"
+        "MATH: 111, 112, 241, 242, 243, 301, 311, 321, 353, 372, 420",
+        "ICS: 111, 141, 211, 212, 241, 311, 314, 355"
       ]
     }
   ],
   "work": [
     {
-      "company": "UH Manoa MATH Department",
-      "position": "MATH 100 - Learning Assistant",
+      "company": "UH Mānoa Department of Mathematics",
+      "position": "MATH 100 Learning Assistant",
       "website": "https://math.hawaii.edu/wordpress/",
       "startDate": "2025-01-13",
       "endDate": "Present",
-      "summary": "Attend 2-3 different recitations that happen twice a week",
+      "summary": "Support undergraduate students in developing mathematical reasoning and problem-solving skills during recitation sessions.",
       "highlights": [
-        "Supports the teaching assistants during recitations",
-        "Quiz proctoring",
-        "Helps students complete worksheets",
-        "Grade worksheet submissions",
-        "Attend weekly meetings with fellow learning assistants, teaching assistants, and the professor"
+        "Assist teaching assistants during recitation sessions",
+        "Guide students through mathematical concepts and worksheets",
+        "Prepare supplementary review materials",
+        "Proctor quizzes and grade worksheet submissions",
+        "Collaborate with learning assistants, teaching assistants, and faculty"
       ]
     },
     {
       "company": "Waipahu Intermediate School",
-      "position": "E-Sports Teacher",
+      "position": "Esports Teacher",
       "website": "https://www.waipahuintermediate.org/",
       "startDate": "2024",
       "endDate": "2026",
-      "summary": "Teach a class related to E-Sports",
+      "summary": "Teach esports-related summer enrichment classes for intermediate school students.",
       "highlights": [
-        "Summer Only (June)",
-        "Taught for 4 weeks, 5 days a week.",
-        "Taught for two sessions a day. One from 8:00 to 10:00 AM. The second from 10:15 AM to 12:15 PM."
+        "Conducted four-week summer instructional programs",
+        "Led two instructional sessions each day",
+        "Promoted teamwork, communication, sportsmanship, and strategic thinking"
       ]
     }
   ],
   "volunteer": [
+    {
+      "organization": "IEEE CDC 2026 STEM Outreach Day",
+      "website": "",
+      "position": "STEM Outreach Organizer",
+      "startDate": "2026",
+      "endDate": "2026",
+      "summary": "Assisted with organizing a STEM outreach event for middle and high school students.",
+      "highlights": [
+        "Assisted with school outreach and event coordination",
+        "Developed informational materials for students, teachers, and parents"
+      ]
+    },
+    {
+      "organization": "University of Hawaiʻi at Mānoa Esports",
+      "website": "",
+      "position": "Super Smash Bros. Ultimate Player",
+      "startDate": "2025",
+      "endDate": "Present",
+      "summary": "Represent UH Mānoa in collegiate and local competitive esports.",
+      "highlights": [
+        "Member of the Super Smash Bros. Ultimate team",
+        "Previously served as Junior Varsity team captain",
+        "Participate in team practices and collegiate competitions",
+        "Compete in local Hawaiʻi tournaments"
+      ]
+    },
     {
       "organization": "Reflection Ministries at Waipahu Free Will Baptist Church",
       "website": "https://reflectionministries.com/",
       "position": "Sunday School Teacher",
       "startDate": "2021",
       "endDate": "Present",
-      "summary": "Leads a Sunday School Class for Elementary School Students.",
+      "summary": "Lead Sunday School classes for elementary school students.",
       "highlights": [
-        "Teaches class every Sunday Morning from 9:30 to 10:15 AM"
-      ]
-    },
-    {
-      "organization": "University of Hawaii at Manoa ESports (UHESports)",
-      "website": "",
-      "position": "Super Smash Bros. Ultimate Player",
-      "startDate": "2025",
-      "endDate": "Present",
-      "summary": "Competes in local and national Smash events.",
-      "highlights": [
-        "Member of the Junior Varsity (JV) Team",
-        "Participates in team practice pairings",
-        "Competes in local Hawaii tournaments",
-        "Competes against other colleges/universities in an online league called PlayVS College League"
+        "Prepare and deliver weekly lessons",
+        "Support student engagement through educational activities"
       ]
     }
   ],
   "awards": [
     {
-      "title": "Academic Honors",
-      "date": "2023",
-      "awarder": "Hawaii Department of Education",
-      "summary": "Awarded by the Hawaii State Department of Education to students who graduated high school with 4 credits of math and science, as well as 2 credits in AP/IB/Running Start courses. ",
-    },
-     {
-      "title": "CTE Honors",
-      "date": "2023",
-      "awarder": "Hawaii Department of Education",
-      "summary": "Awarded by the Hawaii State Department of Education to students who complete a CTE program of study and meet specific academic and performance benchmarks. ",
-    },
-    {
       "title": "B+ Scholarship",
       "date": "2023-Present",
-      "awarder": "State of Hawaii",
-      "summary": "Scholarships awarded to incoming freshmen and continuing students who complete a rigorous high school curriculum with a minimum overall GPA of 3.0 at a Hawai'i public school.",
+      "awarder": "State of Hawaiʻi",
+      "summary": "Scholarship recognizing academic achievement among eligible Hawaiʻi public high school graduates."
     },
     {
       "title": "Mānoa Academic Merit Scholarship",
       "date": "Fall 2023-Spring 2026",
-      "awarder": "University of Hawaii at Manoa",
-      "summary": "Scholarship was awarded for maintaining a 2.5+ GPA.",
+      "awarder": "University of Hawaiʻi at Mānoa",
+      "summary": "Academic merit scholarship supporting undergraduate studies."
+    },
+    {
+      "title": "Academic Honors",
+      "date": "2023",
+      "awarder": "Hawaiʻi Department of Education",
+      "summary": "Recognition for completing advanced high school academic requirements."
+    },
+    {
+      "title": "CTE Honors",
+      "date": "2023",
+      "awarder": "Hawaiʻi Department of Education",
+      "summary": "Recognition for completing a Career and Technical Education program of study and meeting academic and performance benchmarks."
     }
   ],
   "references": [
