@@ -2,7 +2,6 @@
 layout: essay
 type: essay
 title: "UI Frameworks: Making Web Development Easier"
-# All dates must be YYYY-MM-DD format!
 date: 2026-10-15
 published: true
 labels:
@@ -12,52 +11,55 @@ labels:
   - Bootstrap 5
 ---
 
-<img width="400px" class="rounded float-start pe-4" src="/img/UI%20Framework/UX-UI%20Framework.png" alt="UI Frameworks">
+<img width="400px" class="rounded float-start pe-4" src="/img/UI%20Framework/UX-UI%20Framework.png" alt="UI frameworks">
 
-## Introduction
+## Building Websites More Efficiently
 
-In web development, HTML and CSS are two of the main tools for creating websites. They allow developers to create unique websites in many different ways. However, building websites from scratch can become time-consuming, especially when working on more complex projects. This process can be made easier through the use of UI frameworks such as Bootstrap 5. Although learning Bootstrap can be confusing at first, I believe it’s worth learning because it makes web development easier and saves time. 
- 
+Building a website from scratch can be a rewarding experience, but it can also be time-consuming. Developers must consider layout, spacing, navigation, responsiveness, and visual consistency.
 
-## Why Use Bootstrap 5?
+UI frameworks such as Bootstrap 5 help simplify this process by providing reusable components, predefined styling, and layout utilities. Instead of developing every element from scratch, developers can spend more time focusing on functionality and user experience.
 
-A key advantage of using Bootstrap 5 is that it provides components and classes that developers can use without spending too much time writing all the styling themselves. For example, Bootstrap makes it easier to create navigation bars, buttons, and layouts using containers, rows, and columns. Another useful feature of Bootstrap 5 is responsive design, which helps websites adapt to different screen sizes. 
+## Why Use Bootstrap?
 
-According to the official Bootstrap 5 documentation, Bootstrap is designed to help developers build responsive websites using its existing components and layout features. Although this can be done with HTML and CSS, the convenient thing about Bootstrap is that it allows developers to create their websites more efficiently without having to start from scratch.
+One of Bootstrap's primary advantages is its collection of reusable components and classes. Navigation bars, buttons, forms, containers, and grids can be implemented without writing extensive custom CSS.
 
+Bootstrap also supports responsive design, allowing webpages to adapt to different screen sizes. This is particularly useful when developing websites that need to be accessible on computers, tablets, and mobile devices.
 
-## My Experience with Bootstrap 5
+## Bringing Personal Interests Into Web Development
 
-Before doing the experiences and assignments for ICS 314 involving Bootstrap 5, I had no prior knowledge of this UI framework or CSS, although I had heard of HTML before. However, going through the Bootstrap 5 assignments helped me become more familiar with these tools. These assignments allowed me to recreate websites such as Island Snow, Murphy’s, and Banyans. One assignment I particularly enjoyed was choosing a website to recreate on my own. This was a fun and personal experience for me because I chose to recreate the official Super Smash Bros. website.
+Before learning Bootstrap, I had limited experience with HTML and CSS. Through a series of web development exercises, I became more familiar with these technologies by recreating websites such as Island Snow, Murphy's, and Banyans.
+
+One of my favorite exercises involved recreating the official Super Smash Bros. website. As a competitive Super Smash Bros. Ultimate player, this project allowed me to combine my interest in gaming with my growing interest in web development.
 
 <div class="text-center my-4">
   <img
     src="/img/UI%20Framework/smash-bootstrap.png"
     class="img-fluid rounded"
-    alt="My Super Smash Bros. Bootstrap Website"
+    alt="My Super Smash Bros. Bootstrap website"
   >
   <p class="text-muted mt-2">
-    Figure 1: My recreation of the Super Smash Bros. website using Bootstrap 5.
+    My recreation of the Super Smash Bros. website using Bootstrap 5.
   </p>
 </div>
 
-An important thing I noticed while going through these assignments was how useful Bootstrap’s layout system was. Using containers, rows, and columns allowed me to better organize different parts of a webpage without having to write as much CSS. However, I ran into a few challenges, especially when trying to make my websites look similar to the provided examples. For instance, when recreating Murphy’s website, I had to make adjustments to the spacing and alignment of certain parts to make it as close as possible to the given example. Additionally, I had issues with images not loading properly in some of my projects. 
+Through these projects, I learned how Bootstrap's grid system simplifies the organization of webpages. However, I also encountered challenges involving image placement, spacing, and alignment.
 
-Although these problems were frustrating, to say the least, they helped me become more familiar with Bootstrap and understand how it works alongside HTML and CSS. I also learned that Bootstrap doesn’t automatically make everything look perfect, and sometimes you have to make adjustments yourself. 
+These experiences taught me that a UI framework provides useful tools but does not eliminate the need to understand HTML and CSS.
 
+## Benefits and Trade-Offs
 
-## Software Engineering Benefits
+UI frameworks are particularly valuable in collaborative software development. When multiple developers work on the same application, reusable components and shared styling conventions help maintain a consistent appearance.
 
-Another thing I noticed about UI frameworks is that they can make working on larger projects much easier. Bootstrap provides tools such as reusable components and consistent styling, which can be useful when multiple developers are working on the same website. Instead of each person creating their own styles for similar elements, they can use the same Bootstrap classes to keep things consistent.
+Frameworks can also reduce repetitive code and make websites easier to maintain.
 
-Additionally, this can make website maintenance easier for developers since they don’t have to keep writing the same CSS. However, some downsides to Bootstrap are that it takes time to learn the different classes, and customizing certain components can at times be difficult. Having a good understanding of HTML and CSS is important, even when using a framework. 
+However, they are not a perfect solution for every project. Learning a framework takes time, and customizing its components may require additional CSS. Developers must balance the convenience of predefined styling with the flexibility needed to create unique designs.
 
+## Beyond the Framework
 
-## Closing Thoughts
+Learning Bootstrap helped me recognize that effective web development is not simply about making a website look good. It also involves creating interfaces that are responsive, consistent, and maintainable.
 
-Overall, despite the challenges, learning UI frameworks like Bootstrap 5 is worth it. Through my experience in ICS 314, I’ve learned that Bootstrap can make web development more efficient, especially when creating layouts and organizing different sections of a website. Despite the struggles I had in certain parts of my assignments, I feel like I’ve gotten more comfortable using Bootstrap through practice. In the end, I think knowing how to utilize HTML and CSS along with UI frameworks is a useful skill to have in web development as well as in software engineering.
-
+Understanding both the fundamentals of HTML and CSS and the capabilities of UI frameworks provides a valuable foundation for developing modern web applications.
 
 ## AI Usage
 
-I used Grammarly for spell-checking, punctuation, and grammar. I also used ChatGPT to help develop an outline for my essay, organize my ideas, and refine my writing.
+Grammarly was used for spell-checking, punctuation, and grammar. ChatGPT assisted with outlining, organizing, and revising the essay.
